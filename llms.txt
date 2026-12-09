@@ -1,0 +1,19 @@
+# property-live-poll-python
+
+> A typed Python property-management session with a live maintenance poll.
+
+## What this repository proves
+
+User outcome: Shows a typed migration boundary for a property-management live poll.
+Use case: property session polling
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: realtime.channel.create, realtime.publish, realtime.presence.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_property_poll_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
